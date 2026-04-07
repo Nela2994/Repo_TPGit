@@ -1,4 +1,4 @@
-# #Ejercicio 1— “Caja del Kiosco”
+# #Ejercicio 1— “Caja del Kiosco”..
 nombre = input("Ingrese el nombre del cliente: ")
 while not nombre.isalpha() or nombre == "":
     nombre = input("Error. El nombre debe contener solo letras y no estar vacío: ")
